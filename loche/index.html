@@ -536,7 +536,7 @@ html[data-theme="night"] .app-save{color:#1d1204;}
     if (night) root.setAttribute('data-theme', 'night'); else root.removeAttribute('data-theme');
     $('btnNight').setAttribute('aria-pressed', night ? 'true' : 'false');
     var meta = doc.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', night ? '#090603' : '#080b0f');
+    if (meta) meta.setAttribute('content', night ? '#090603' : '#090b10');
   }
   applyTheme();
   $('btnNight').addEventListener('click', function(){
